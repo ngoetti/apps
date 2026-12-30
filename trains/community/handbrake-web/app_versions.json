@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/handbrake-web/1.2.16",
+        "location": "/home/nick/projects/truenas-apps/trains/community/handbrake-web/1.2.16",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "0.8.1_1.2.16",

@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/calibre-web/2.1.29",
+        "location": "/home/nick/projects/truenas-apps/trains/community/calibre-web/2.1.29",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "0.6.28_2.1.29",

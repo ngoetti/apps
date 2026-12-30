@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/searxng/1.5.0",
+        "location": "/home/nick/projects/truenas-apps/trains/community/searxng/1.5.0",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "2026.12.29-520f91eae_1.5.0",

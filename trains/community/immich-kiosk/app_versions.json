@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/immich-kiosk/1.0.44",
+        "location": "/home/nick/projects/truenas-apps/trains/community/immich-kiosk/1.0.44",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "0.48.1_1.0.44",

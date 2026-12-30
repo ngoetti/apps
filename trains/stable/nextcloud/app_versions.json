@@ -1,13 +1,13 @@
 {
-    "2.4.0": {
+    "2.4.1": {
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/stable/nextcloud/2.4.0",
-        "last_update": "2026-12-29 16:28:55",
+        "location": "/home/nick/projects/truenas-apps/trains/stable/nextcloud/2.4.1",
+        "last_update": "2026-12-30 10:29:49",
         "required_features": [],
-        "human_version": "35.0.4_2.4.0",
-        "version": "2.4.0",
+        "human_version": "35.0.4_2.4.1",
+        "version": "2.4.1",
         "app_metadata": {
             "annotations": {
                 "min_scale_version": "24.10.2.2"
@@ -130,7 +130,7 @@
             ],
             "title": "Nextcloud",
             "train": "stable",
-            "version": "2.4.0"
+            "version": "2.4.1"
         },
         "schema": {
             "groups": [
@@ -1872,14 +1872,14 @@
             ],
             "title": "Nextcloud",
             "train": "stable",
-            "version": "2.4.0"
+            "version": "2.4.1"
         }
     },
     "2.3.65": {
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/stable/nextcloud/2.3.65",
+        "location": "/home/nick/projects/truenas-apps/trains/stable/nextcloud/2.3.65",
         "last_update": "2026-10-20 14:35:21",
         "required_features": [],
         "human_version": "34.0.4_2.3.65",
@@ -3722,7 +3722,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/stable/nextcloud/2.3.39",
+        "location": "/home/nick/projects/truenas-apps/trains/stable/nextcloud/2.3.39",
         "last_update": "2026-10-20 14:35:21",
         "required_features": [],
         "human_version": "33.0.5_2.3.39",
@@ -5543,7 +5543,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/stable/nextcloud/2.3.0",
+        "location": "/home/nick/projects/truenas-apps/trains/stable/nextcloud/2.3.0",
         "last_update": "2026-10-20 14:35:21",
         "required_features": [],
         "human_version": "32.0.6_2.3.0",

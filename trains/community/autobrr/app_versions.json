@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/autobrr/1.4.44",
+        "location": "/home/nick/projects/truenas-apps/trains/community/autobrr/1.4.44",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "v1.94.0_1.4.44",

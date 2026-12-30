@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/scryer/1.0.15",
+        "location": "/home/nick/projects/truenas-apps/trains/community/scryer/1.0.15",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "0.24.0_1.0.15",

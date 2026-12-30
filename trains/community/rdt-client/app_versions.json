@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/rdt-client/1.1.38",
+        "location": "/home/nick/projects/truenas-apps/trains/community/rdt-client/1.1.38",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "2.0.150_1.1.38",

@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/lazylibrarian/1.1.160",
+        "location": "/home/nick/projects/truenas-apps/trains/community/lazylibrarian/1.1.160",
         "last_update": "2026-12-29 17:01:16",
         "required_features": [],
         "human_version": "488f2e3f-ls434_1.1.160",

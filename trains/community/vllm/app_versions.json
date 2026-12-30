@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/vllm/1.0.37",
+        "location": "/home/nick/projects/truenas-apps/trains/community/vllm/1.0.37",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "v0.36.0_1.0.37",

@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/stable/seaweedfs/1.2.61",
+        "location": "/home/nick/projects/truenas-apps/trains/stable/seaweedfs/1.2.61",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "4.59_1.2.61",

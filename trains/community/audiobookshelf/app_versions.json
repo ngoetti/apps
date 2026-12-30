@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/audiobookshelf/1.6.34",
+        "location": "/home/nick/projects/truenas-apps/trains/community/audiobookshelf/1.6.34",
         "last_update": "2026-12-29 18:08:19",
         "required_features": [],
         "human_version": "3.0.1_1.6.34",

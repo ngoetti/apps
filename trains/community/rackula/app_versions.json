@@ -3,7 +3,7 @@
         "healthy": true,
         "supported": true,
         "healthy_error": null,
-        "location": "/__w/apps/apps/trains/community/rackula/1.2.42",
+        "location": "/home/nick/projects/truenas-apps/trains/community/rackula/1.2.42",
         "last_update": "2026-12-29 16:28:55",
         "required_features": [],
         "human_version": "26.12.2_1.2.42",
